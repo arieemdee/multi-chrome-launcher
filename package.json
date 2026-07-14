@@ -1,0 +1,23 @@
+{
+  "name": "multi-chrome-uploader",
+  "version": "1.0.0",
+  "description": "Membuka banyak Chrome dengan profile/cache terpisah untuk upload video ke banyak akun Google/YouTube",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer-core": "^22.13.1"
+  },
+  "bin": "index.js",
+  "pkg": {
+    "targets": [
+      "node20-win-x64"
+    ],
+    "assets": [
+      "views/**/*",
+      "public/**/*"
+    ]
+  }
+}

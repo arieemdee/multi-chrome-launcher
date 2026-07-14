@@ -1,0 +1,31 @@
+{
+  "chromePath": "",
+  "startUrl": "https://studio.youtube.com",
+  "launchDelayMs": 1500,
+  "profiles": [
+    {
+      "name": "Masjid Baiturridho Gadingan",
+      "userDataDir": "./profiles/baiturridho",
+      "windowSize": { "width": 1280, "height": 800 },
+      "windowPosition": { "x": 0, "y": 0 }
+    },
+    {
+      "name": "Masjid Gelora",
+      "userDataDir": "./profiles/gelora",
+      "windowSize": { "width": 1280, "height": 800 },
+      "windowPosition": { "x": 100, "y": 50 }
+    },
+    {
+      "name": "MD Engine",
+      "userDataDir": "./profiles/mdengine",
+      "windowSize": { "width": 1280, "height": 800 },
+      "windowPosition": { "x": 200, "y": 100 }
+    },
+    {
+      "name": "Clara",
+      "userDataDir": "./profiles/clara",
+      "windowSize": { "width": 1280, "height": 800 },
+      "windowPosition": { "x": 200, "y": 100 }
+    }
+  ]
+}
