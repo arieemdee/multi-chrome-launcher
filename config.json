@@ -1,0 +1,41 @@
+{
+  "_comment": "Kosongkan chromePath jika Chrome terinstall di lokasi default. Isi manual jika perlu, misal: C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "chromePath": "",
+  "_comment2": "Semua folder cache/profile akan dibuat di dalam folder ini, satu subfolder per akun",
+  "baseCacheDir": "./chrome-profiles",
+  "_comment3": "URL default yang dibuka saat Chrome jalan. Bisa langsung ke YouTube Studio upload",
+  "startUrl": "https://studio.youtube.com/",
+  "_comment4": "Kalau true, jendela Chrome akan otomatis disusun rapi (grid) di layar",
+  "tileWindows": true,
+  "_comment5": "Resolusi layar kamu, dipakai untuk menghitung tata letak grid saat tileWindows=true",
+  "screenSize": {
+    "width": 1920,
+    "height": 1080
+  },
+  "_comment6": "Ukuran jendela dipakai HANYA kalau tileWindows=false",
+  "windowSize": {
+    "width": 1280,
+    "height": 800
+  },
+  "_comment7": "Cara 1: sebutkan profile satu-satu (nama bebas, akan jadi nama folder cache). Set enabled:false untuk skip sementara. url per-profile bisa override startUrl.",
+  "profiles": [
+    {
+      "name": "masjid-al-falah",
+      "enabled": true
+    },
+    {
+      "name": "masjid-nurul-iman",
+      "enabled": true
+    },
+    {
+      "name": "masjid-baiturrahman",
+      "enabled": true
+    },
+    {
+      "name": "masjid-al-hidayah",
+      "enabled": true
+    }
+  ],
+  "_comment8": "Cara 2 (alternatif): kalau 'profiles' dikosongkan jadi [], isi 'count' untuk auto-generate profile-1..profile-N. Contoh: \"profiles\": [], \"count\": 10",
+  "count": 0
+}

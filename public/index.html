@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panel Kelola Masjid — Multi Chrome Launcher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="arch-mark" aria-hidden="true"></span>
+      <div>
+        <h1>Panel Kelola Masjid</h1>
+        <p class="subtitle">Satu Chrome, satu akun, satu masjid — tidak akan tertukar</p>
+      </div>
+    </div>
+    <button id="launchAllBtn" class="btn btn-primary">Buka Semua Chrome</button>
+  </header>
+
+  <main>
+    <section id="statusBar" class="status-bar" hidden></section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Tambah Masjid Baru</h2>
+      </div>
+      <form id="addForm" class="add-form">
+        <input type="text" id="newName" placeholder="Nama masjid, mis. masjid-al-falah" required>
+        <input type="text" id="newUrl" placeholder="URL khusus (opsional, default: startUrl)">
+        <button type="submit" class="btn btn-accent">Tambah</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header">
+        <h2>Daftar Masjid</h2>
+        <span id="countBadge" class="count-badge">0 profile</span>
+      </div>
+      <div id="profileGrid" class="profile-grid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-header collapsible" id="settingsToggle">
+        <h2>Pengaturan Umum</h2>
+        <span class="chevron">▾</span>
+      </div>
+      <div id="settingsBody" class="settings-body" hidden>
+        <label>
+          Chrome Path (kosongkan untuk auto-deteksi)
+          <input type="text" id="chromePath" placeholder="C:\Program Files\Google\Chrome\Application\chrome.exe">
+        </label>
+        <label>
+          Folder Cache Utama
+          <input type="text" id="baseCacheDir">
+        </label>
+        <label>
+          URL Default Saat Chrome Dibuka
+          <input type="text" id="startUrl">
+        </label>
+        <label class="checkbox-row">
+          <input type="checkbox" id="tileWindows">
+          Susun jendela otomatis (grid) di layar
+        </label>
+        <div class="grid-2">
+          <label>
+            Lebar Layar (px)
+            <input type="number" id="screenWidth">
+          </label>
+          <label>
+            Tinggi Layar (px)
+            <input type="number" id="screenHeight">
+          </label>
+        </div>
+        <button id="saveSettingsBtn" class="btn btn-primary">Simpan Pengaturan</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

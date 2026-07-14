@@ -1,0 +1,29 @@
+{
+  "name": "multi-chrome-launcher",
+  "version": "1.0.0",
+  "description": "Membuka banyak Chrome sekaligus, tiap Chrome dengan folder cache/profile terpisah, jumlah & nama diatur lewat config.json",
+  "main": "src/main.js",
+  "bin": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "gui": "node src/server.js",
+    "cli": "node src/main.js --cli",
+    "build": "pkg . --output dist/multi-chrome-launcher"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "pkg": {
+    "assets": [
+      "public/**/*"
+    ],
+    "targets": [
+      "node18-win-x64"
+    ],
+    "outputPath": "dist"
+  },
+  "license": "MIT"
+}
