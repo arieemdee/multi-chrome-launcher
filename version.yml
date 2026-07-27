@@ -1,0 +1,11 @@
+lang: 1033
+icons:
+  - id: 1
+    sourceFile: favicon.ico
+version:
+  fileVersion: "1.0.0.0"
+  productVersion: "1.0.0.0"
+  fileDescription: "Chrome Launcher"
+  productName: "Multi Chrome Launcher"
+  companyName: "MD Engine"
+  legalCopyright: "Copyright (C) 2024 MD Engine"

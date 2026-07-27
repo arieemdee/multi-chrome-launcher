@@ -8,7 +8,8 @@
     "start": "node src/main.js",
     "gui": "node src/server.js",
     "cli": "node src/main.js --cli",
-    "build": "pkg . --output dist/multi-chrome-launcher"
+    "build": "pkg . --output dist/multi-chrome-launcher",
+    "icon": "npx resedit-cli \"dist/multi-chrome-launcher.exe\" \"dist/multi-chrome-launcher.exe\" --definition version.yml"
   },
   "engines": {
     "node": ">=14"
@@ -25,5 +26,8 @@
     ],
     "outputPath": "dist"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "resedit-cli": "^3.1.0"
+  }
 }
