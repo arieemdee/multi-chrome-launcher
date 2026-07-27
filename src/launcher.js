@@ -93,6 +93,10 @@ function launchOneProfile(config, profile, windowRect) {
     '--no-first-run',
     '--no-default-browser-check',
     '--new-window',
+    // Google mendeteksi Chrome yang dikendalikan CDP (Puppeteer) dan
+    // menampilkan "This browser or app may not be secure". Flag di bawah
+    // menghilangkan salah satu penanda automation-nya.
+    '--disable-blink-features=AutomationControlled',
   ];
 
   if (windowRect) {
